@@ -1,17 +1,15 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+Belangrijke plekken uit Dark Souls III.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Firelink Shrine
 
-## VUL AAN
+Een home base waar je kan up levelen,wapens upgraden en praten met de mensen die daar zijn voor storys en quests.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## High Wall of Lothric
 
-## VUL AAN
+de eerste area waar echt enemies zijn en loot op verder te gaan in de story.
 
-VUL AAN
+## Kiln of the first flame
 
-## VUL AAN
-
-VUL AAN
+het laatste gebied van de game waar je vecht tegen de soul of cinders ( de final boss).
